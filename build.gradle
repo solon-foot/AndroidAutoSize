@@ -26,7 +26,8 @@ tasks.register('clean', Delete) {
 ext {
     minSdkVersion = 14
     targetSdkVersion = 36
-    compileSdkVersion = 36
+    compileSdkVersion = 27
+    demoCompileSdkVersion = 36
     versionCode = 41
     versionName = "1.2.1"
     appcompat_v7 = "com.android.support:appcompat-v7:28.0.0"

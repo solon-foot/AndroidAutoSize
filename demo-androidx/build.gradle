@@ -2,7 +2,7 @@ apply plugin: 'com.android.application'
 
 android {
     namespace 'me.jessyan.autosize.demo.androidx'
-    compileSdk rootProject.compileSdkVersion
+    compileSdk rootProject.demoCompileSdkVersion
 
     defaultConfig {
         applicationId "me.jessyan.autosize.demo.androidx"
